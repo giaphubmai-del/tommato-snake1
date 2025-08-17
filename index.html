@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snake Game</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+      color: white;
+    }
+    h1 {
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+    canvas {
+      background: #111;
+      border: 3px solid #fff;
+      border-radius: 10px;
+      display: none;
+      box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 20px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(45deg, #4caf50, #2e7d32);
+      color: white;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+    }
+    button:hover {
+      background: linear-gradient(45deg, #66bb6a, #388e3c);
+      transform: scale(1.05);
+    }
+    #scoreBoard {
+      margin-top: 15px;
+      font-size: 22px;
+      font-weight: bold;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>🐍 Snake Game</h1>
+  <button id="playBtn">▶ Play Game</button>
+  <canvas id="gameCanvas" width="400" height="400"></canvas>
+  <div id="scoreBoard">Score: 0</div>
+  <script src="snake.js"></script>
+</body>
+</html>
+<link rel="icon" type="image/png" href="logo.png">
